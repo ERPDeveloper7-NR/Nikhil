@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# NOTE: models/*.pkl are intentionally NOT ignored.
+# They must be pushed to GitHub, otherwise the deployed app has no model to load.

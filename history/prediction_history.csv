@@ -1,0 +1,4 @@
+Time,Model,Predicted Price,Accuracy %,OverallQual,GrLivArea,TotalBsmtSF,1stFlrSF,2ndFlrSF,GarageCars,GarageArea,YearBuilt,YearRemodAdd,FullBath,HalfBath,TotRmsAbvGrd,Fireplaces,LotArea,YrSold,Neighborhood,HouseStyle,ExterQual,KitchenQual,BsmtQual,CentralAir,GarageType
+29-Aug-2026 16:00:41,Gradient Boosting,199300.86,91.24,7,1710,856,856,854,2,548,2003,2003,2,1,8,0,8450,2008,CollgCr,2Story,Gd,Gd,Gd,Y,Attchd
+29-Aug-2026 16:10:41,Gradient Boosting,386138.6,91.24,9,2500,1600,1600,900,3,800,2007,2007,3,1,10,1,12000,2009,NridgHt,2Story,Ex,Ex,Ex,Y,Attchd
+29-Aug-2026 16:20:41,Lasso Regression,97942.58,90.33,5,1050,700,1050,0,1,280,1958,1975,1,0,5,0,7200,2007,OldTown,1Story,TA,TA,TA,N,Detchd
